@@ -16,8 +16,8 @@ Documento central de engenharia, arquitetura, histórico de compilações, infra
 | **Conta Expo EAS** | `edmiltondefacio` (`pbaduaneira@gmail.com`) |
 | **Keystore Oficial de Produção** | `Build Credentials 69aDtGY9fe` (SHA1: `98:AF:E3:48:E9:73:F6:3B:0C:C8:BB:2B:5A:CF:94:3F:54:CF:B9:A3`) |
 | **Repositório Oficial no GitHub** | [https://github.com/pbaduaneira-lang/TrokaUp](https://github.com/pbaduaneira-lang/TrokaUp) |
-| **Ambiente Web / Vercel** | [https://trokaup.vercel.app](https://trokaup.vercel.app) |
-| **URL Oficial da Política de Privacidade** | `https://trokaup.vercel.app/privacy` *(e rota nativa `/privacy`)* |
+| **Ambiente Web / Vercel** | [https://www.trokaup.com.br](https://www.trokaup.com.br) |
+| **URL Oficial da Política de Privacidade** | `https://www.trokaup.com.br/privacy.html` *(ou `https://www.trokaup.com.br/privacy` com vercel.json)* |
 
 ---
 
@@ -66,7 +66,7 @@ O banco de dados opera na nuvem da AWS (São Paulo - `sa-east-1`) via Supabase, 
 ## 🛡️ 5. Google Play Store & Conformidade
 
 1. **Política de Privacidade:**
-   - URL cadastrada na seção *Conteúdo do app*: `https://trokaup.vercel.app/privacy`.
+   - URL cadastrada na seção *Conteúdo do app*: `https://www.trokaup.com.br/privacy.html`.
 2. **UGC & Moderação de Conteúdo:**
    - Modais de denúncia em anúncios e no chat vinculados à tabela `public.reports` e endpoint `/api/reports`.
 3. **Exclusão de Conta e Dados:**

@@ -46,8 +46,8 @@ export const Config = {
   POLLING_NOTIFICATION_INTERVAL_MS: 8000,
 
   // Links de Suporte e Políticas
-  PRIVACY_POLICY_URL: 'https://trokaup.com/privacidade',
-  TERMS_OF_USE_URL: 'https://trokaup.com/termos',
+  PRIVACY_POLICY_URL: 'https://www.trokaup.com.br/privacy.html',
+  TERMS_OF_USE_URL: 'https://www.trokaup.com.br',
   SUPPORT_EMAIL: 'suporte@trokaup.com',
 };
 
