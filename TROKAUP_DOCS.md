@@ -11,7 +11,7 @@ Documento central de engenharia, arquitetura, histórico de compilações, infra
 | **Nome da Plataforma** | **TrokaUp** |
 | **Slogan Oficial** | *Transforme o que você tem no que você quer. Escambo moderno & sustentável.* |
 | **Identificador do Pacote Android** | `com.trokaup.app` |
-| **Versão Atual de Lançamento** | `1.0.0` (**versionCode 9**) |
+| **Versão Atual de Lançamento** | `1.0.0` (**versionCode 10**) |
 | **EAS Project ID (Expo)** | `c034a9d3-bdc5-4116-8a7e-1d07aed5bce0` |
 | **Conta Expo EAS** | `edmiltondefacio` (`pbaduaneira@gmail.com`) |
 | **Keystore Oficial de Produção** | `Build Credentials 69aDtGY9fe` (SHA1: `98:AF:E3:48:E9:73:F6:3B:0C:C8:BB:2B:5A:CF:94:3F:54:CF:B9:A3`) |
@@ -25,12 +25,11 @@ Documento central de engenharia, arquitetura, histórico de compilações, infra
 
 | Propriedade | Detalhe |
 | :--- | :--- |
-| **Versão / Code** | `1.0.0` (versionCode `9`) |
-| **Build ID no Expo** | `0cdc23e2-71fb-4d8c-aff5-3ec3a891c750` |
+| **Versão / Code** | `1.0.0` (versionCode `10`) |
+| **Pacote Local Oficial** | `C:\Trokaup\TrokaUp-v1.0.0-build10.aab` (75.6 MB) |
 | **Assinatura (SHA1)** | `98:AF:E3:48:E9:73:F6:3B:0C:C8:BB:2B:5A:CF:94:3F:54:CF:B9:A3` |
-| **Ícones do App** | 100% TrokaUp oficial sincronizados com a Ficha da Loja |
-| **Link Direto de Download** | [https://expo.dev/artifacts/eas/TUMwkFu1Pt828ze7OUfGZYjBk1Nz3OAkP3MCPXY9eNY.aab](https://expo.dev/artifacts/eas/TUMwkFu1Pt828ze7OUfGZYjBk1Nz3OAkP3MCPXY9eNY.aab) |
-| **Painel de Builds** | [https://expo.dev/accounts/edmiltondefacio/projects/trokaup/builds](https://expo.dev/accounts/edmiltondefacio/projects/trokaup/builds) |
+| **Ícones do App** | 100% TrokaUp oficial sincronizados (fundo plano `#0E0F21`, safe zone 68%) |
+| **Keystore Utilizada** | `@edmiltondefacio__trokaup.jks` / `Build Credentials 69aDtGY9fe` |
 
 ---
 
