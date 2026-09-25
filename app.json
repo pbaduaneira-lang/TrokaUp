@@ -14,7 +14,7 @@
     },
     "android": {
       "package": "com.trokaup.app",
-      "versionCode": 9,
+      "versionCode": 10,
       "permissions": [
         "CAMERA",
         "READ_MEDIA_IMAGES",
