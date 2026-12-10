@@ -1,7 +1,8 @@
 {
+  "buildCommand": "npm run build:web",
+  "outputDirectory": "dist",
   "cleanUrls": true,
-  "rewrites": [
-    { "source": "/privacy", "destination": "/privacy.html" },
-    { "source": "/privacidade", "destination": "/privacy.html" }
+  "redirects": [
+    { "source": "/privacidade", "destination": "/privacy", "permanent": true }
   ]
 }
